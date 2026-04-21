@@ -1,0 +1,111 @@
+
+
+
+body {
+    background-color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+h2 {
+    display: none;
+}
+
+span {
+    color: rgb(13, 195, 231);
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: white;
+    border-bottom: 1px solid rgb(246, 245, 245);
+    /* box-shadow: 10px 10px 10px rgb(209, 206, 206); */
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+    color: rgb(7, 136, 187);
+    opacity: 0.8;
+}
+
+.icons p :hover {
+    transform: scale(2);
+    transition: 0.6s ease ;
+    opacity: 1;
+}
+
+.icons p :active {
+    transform: scale(0.8);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+li:hover {
+    background-color: aqua;
+    text-indent: 10px;
+    font-style: italic;
+    transition: 0.5s;
+}
+
+.container:hover {
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 700px) {
+
+    .icons {
+        display: none;
+    }
+
+    h2 {
+        display: block;
+    }
+
+    #span.spin{
+        transform: rotateX(90deg);
+    }
+
+    .container , #nav{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    #hide {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 10.3vh;
+        left: 0;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+        transition: 1s all;
+        z-index: -1;
+    }
+
+    li {
+        background-color: white;
+        width: 100vw;
+        padding: 20px;
+    }
+
+    #hide.slide {
+        top: -50vh;
+        position: fixed;
+    }
+}
